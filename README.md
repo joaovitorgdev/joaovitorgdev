@@ -1,4 +1,4 @@
-# João Vitor G. Santos
+# João Vitor G Santos
 
 Desenvolvedor Python: back-end, automação e IA aplicada.
 Estagiário de desenvolvimento de software (Python) na Secretaria de Estado de Educação de Minas Gerais.
