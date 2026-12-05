@@ -1,64 +1,27 @@
-<div align="center">
-  <h1>👨🏻‍💻 João Vitor</h1>
-  <h3>Desenvolvedor Python Júnior · APIs, Automação e IA Aplicada</h3>
+# João Vitor G. Santos
 
-  <p>Construo APIs, automações e ferramentas com IA que tiram trabalho manual das pessoas — e confiro cada resultado antes de entregar.</p>
-</div>
+Desenvolvedor Python: back-end, automação e IA aplicada.
+Estagiário de desenvolvimento de software (Python) na Secretaria de Estado de Educação de Minas Gerais.
+Engenharia de Software na UNINTER, em curso. Grande BH, MG.
 
----
+## Projetos
 
-### Sobre mim
+| Projeto | O que resolve | Como está provado |
+|---|---|---|
+| [malha-fina](https://github.com/joaovitorgdev/malha-fina) | Gateway MCP que bloqueia injeção indireta de prompt em documentos públicos em português | 52 testes, 84% de cobertura, CI e teste cego documentado |
+| [painel-escolas-fastapi](https://github.com/joaovitorgdev/painel-escolas-fastapi) | API REST e painel para uma rede de escolas, com controle de revisão (409 em conflito) | FastAPI, SQLAlchemy 2, Alembic, PostgreSQL, Docker e CI em SQLite e PostgreSQL |
+| [extrator-editais](https://github.com/joaovitorgdev/extrator-editais) | PDF de edital vira JSON pesquisável, processado em fila | FastAPI, Redis/RQ, JWT, PostgreSQL, Claude com saída Pydantic e 23 testes |
+| [segundo-cerebro-ia](https://github.com/joaovitorgdev/segundo-cerebro-ia) | Memória de longo prazo para agentes de IA via hooks | Python puro, sem dependências, com CI |
+| [pipeline-video-ia](https://github.com/joaovitorgdev/pipeline-video-ia) | Roteiro em JSON vira vídeo narrado e legendado | ffmpeg, faster-whisper, Playwright e 62 testes sem rede |
+| [atlas-escolar-demo](https://github.com/joaovitorgdev/atlas-escolar-demo) | Planilhas viram painel com mapa das 47 regionais de MG | [Demo ao vivo](https://joaovitorgdev.github.io/atlas-escolar-demo/), com dados fictícios |
 
-- 🏛️ Desenvolvo sistemas e painéis de dados na Diretoria de TI da Secretaria de Educação de Minas Gerais (rede estadual, 47 regionais)
-- 🤖 Uso agentes de IA (Claude Code, MCP) no dia a dia — com testes e revisão de tudo o que é gerado
-- 🧪 Projetos com testes em pytest e CI no GitHub Actions; Docker no painel-escolas-fastapi
-- 💡 Buscando vaga de Desenvolvedor Python / Back-End / Automação / IA júnior
-- 📫 joaovitorg.dev@gmail.com
+## No dia a dia
 
----
+Python, FastAPI, SQL (PostgreSQL e SQLite), pytest, Docker, GitHub Actions e Linux.
+Uso agentes de IA (Claude Code) para programar e reviso com testes tudo o que eles geram.
 
-### 🚀 Projetos em destaque
+## In English
 
-- 🧠 [segundo-cerebro-ia](https://github.com/joaovitorgdev/segundo-cerebro-ia) — memória de longo prazo para Claude Code e Codex via hooks: busca TF-IDF própria (Python puro) e notas Obsidian; lição que contradiz outra marca a antiga como substituída, sem apagar. pytest + CI.
-- ⚙️ [painel-escolas-fastapi](https://github.com/joaovitorgdev/painel-escolas-fastapi) — API REST com FastAPI: SQLAlchemy 2 com Alembic (SQLite e PostgreSQL), validação Pydantic, controle de revisão (HTTP 409), uploads com limites, docker-compose e CI nos dois bancos.
-- 🗺️ [atlas-escolar-demo](https://github.com/joaovitorgdev/atlas-escolar-demo) ([demo ao vivo](https://joaovitorgdev.github.io/atlas-escolar-demo)) — ETL de planilhas para SQLite e site estático com mapa 3D; dados fictícios.
-- 🎬 [pipeline-video-ia](https://github.com/joaovitorgdev/pipeline-video-ia) — roteiro gerado pela API do Claude com saída estruturada (Pydantic), narração TTS, legendas com faster-whisper, render com ffmpeg e publicação com Playwright. 62 testes sem rede.
+Python developer (back-end, automation, applied AI) based in Belo Horizonte, Brazil. Software development intern at the Minas Gerais State Department of Education. English B2.
 
----
-
-### 🛠️ Tecnologias
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=py,fastapi,postgres,js,html,css,sqlite,docker,linux,git,githubactions" height="50" alt="tecnologias" />
-</div>
-
----
-
-### 📊 Minhas Estatísticas
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=joaovitorgdev&show_icons=true&theme=dracula&hide_border=true&include_all_commits=true" height="170" alt="estatísticas do GitHub" />
-</div>
-
----
-
-### 📫 Onde me encontrar
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/guimaraesjoaovitor/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:joaovitorg.dev@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-</div>
-
----
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joaovitorgdev/joaovitorgdev/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joaovitorgdev/joaovitorgdev/output/pacman-contribution-graph.svg">
-    <img alt="Pacman Contribution Graph" src="https://raw.githubusercontent.com/joaovitorgdev/joaovitorgdev/output/pacman-contribution-graph.svg">
-  </picture>
-</p>
+[LinkedIn](https://www.linkedin.com/in/guimaraesjoaovitor/) · joaovitorg.dev@gmail.com
