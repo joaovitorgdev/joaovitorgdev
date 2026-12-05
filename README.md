@@ -8,7 +8,7 @@ Engenharia de Software na UNINTER, em curso. Grande BH, MG.
 
 | Projeto | O que resolve | Como está provado |
 |---|---|---|
-| [malha-fina](https://github.com/joaovitorgdev/malha-fina) | Gateway MCP que detecta injeção indireta de prompt em documentos públicos em português | 52 testes, 84% de cobertura e CI; no teste final pegou 22 de 36 ataques, com 1 falso positivo em 24 textos limpos |
+| [malha-fina](https://github.com/joaovitorgdev/malha-fina) | Gateway MCP que detecta injeção indireta de prompt em documentos públicos em português | 52 testes, 84% de cobertura e CI; no teste final sintético, escrito por outro modelo, pegou 22 de 36 ataques, com 1 falso positivo em 24 textos limpos |
 | [painel-escolas-fastapi](https://github.com/joaovitorgdev/painel-escolas-fastapi) | API REST e painel para uma rede de escolas, com controle de revisão (409 em conflito) | FastAPI, SQLAlchemy 2, Alembic, PostgreSQL, Docker e CI em SQLite e PostgreSQL |
 | [segundo-cerebro-ia](https://github.com/joaovitorgdev/segundo-cerebro-ia) | Memória de longo prazo para agentes de IA via hooks | Python puro, sem dependências, com CI |
 | [pipeline-video-ia](https://github.com/joaovitorgdev/pipeline-video-ia) | Roteiro em JSON vira vídeo narrado e legendado | ffmpeg, faster-whisper, Playwright e 62 testes de unidade de lógica pura, sem rede |
