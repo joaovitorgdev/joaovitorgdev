@@ -1,0 +1,43 @@
+name: perfil
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: ["perfil/svg/**"]
+  schedule:
+    - cron: "23 9 * * *" # 06:23 em Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: perfil
+  cancel-in-progress: false
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - run: npm run tipos
+      - run: npm run gerar
+        env:
+          # METRICS_TOKEN é opcional: sem ele, só dados públicos
+          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN || github.token }}
+      - name: Commit dos SVGs
+        run: |
+          git add perfil/svg
+          if git diff --cached --quiet; then
+            echo "Nada mudou."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: atualiza os SVGs do perfil"
+          git push

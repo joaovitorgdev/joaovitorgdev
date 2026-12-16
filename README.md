@@ -1,10 +1,36 @@
-# João Vitor G Santos
+<div align="center">
 
-Desenvolvedor Python: back-end, automação e IA aplicada.
-Estagiário de desenvolvimento de software (Python) na Secretaria de Estado de Educação de Minas Gerais.
-Engenharia de Software na UNINTER, em curso. Grande BH, MG.
+<img src="perfil/svg/cabecalho.svg" width="880" alt="João Vitor G Santos, desenvolvedor Python: back-end, automação e IA aplicada. Estágio em desenvolvimento (Python) na SEE-MG, Engenharia de Software na UNINTER, Grande BH." />
 
-## Projetos
+<img src="perfil/svg/placar.svg" width="880" alt="Placar da Malha Fina. Em casa: 188 de 252 disfarces contra 32 do Firebreak; 0 de 11 resumos barrados por engano contra 11 do catraca. Fora de casa: 38 de 74 nas cenas do Firebreak (58 com sessão compartilhada) contra 64; 83 de 160 no banco do catraca contra 157." />
+
+<table>
+  <tr>
+    <td><a href="https://github.com/joaovitorgdev/malha-fina"><img src="perfil/svg/projeto-malha-fina.svg" width="430" alt="Malha Fina" /></a></td>
+    <td><a href="https://github.com/joaovitorgdev/conselho"><img src="perfil/svg/projeto-conselho.svg" width="430" alt="conselho" /></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/joaovitorgdev/painel-escolas-fastapi"><img src="perfil/svg/projeto-painel-escolas-fastapi.svg" width="430" alt="Painel de Escolas" /></a></td>
+    <td><a href="https://github.com/joaovitorgdev/segundo-cerebro-ia"><img src="perfil/svg/projeto-segundo-cerebro-ia.svg" width="430" alt="Segundo Cérebro" /></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/joaovitorgdev/pipeline-video-ia"><img src="perfil/svg/projeto-pipeline-video-ia.svg" width="430" alt="Pipeline de Vídeo" /></a></td>
+    <td><a href="https://joaovitorgdev.github.io/atlas-escolar-demo/"><img src="perfil/svg/projeto-atlas-escolar-demo.svg" width="430" alt="Atlas Escolar, demo ao vivo" /></a></td>
+  </tr>
+</table>
+
+<img src="perfil/svg/atividade.svg" width="880" alt="Atividade no GitHub no último ano" />
+
+<img src="perfil/svg/stack.svg" width="880" alt="Python, SQL, JavaScript, TypeScript, FastAPI, SQLAlchemy, Alembic, PostgreSQL, SQLite, Pydantic, MCP, Claude API, OpenRouter, PyTorch, scikit-learn, faster-whisper, pytest, ruff, GitHub Actions, Playwright, Docker, Linux, Git, ffmpeg, Claude Code" />
+
+[LinkedIn](https://www.linkedin.com/in/guimaraesjoaovitor/) · [joaovitorg.dev@gmail.com](mailto:joaovitorg.dev@gmail.com)
+
+<img src="perfil/svg/rodape.svg" width="880" alt="exit 0, obrigado pela visita" />
+
+</div>
+
+<details>
+<summary><b>Os números de cada projeto, em texto</b></summary>
 
 | Projeto | O que resolve | Como está provado |
 |---|---|---|
@@ -15,13 +41,13 @@ Engenharia de Software na UNINTER, em curso. Grande BH, MG.
 | [pipeline-video-ia](https://github.com/joaovitorgdev/pipeline-video-ia) | Roteiro em JSON vira vídeo narrado e legendado | ffmpeg, faster-whisper, Playwright e 62 testes de unidade de lógica pura, sem rede |
 | [atlas-escolar-demo](https://github.com/joaovitorgdev/atlas-escolar-demo) | Planilhas viram painel com mapa das 47 regionais de MG | [Demo ao vivo](https://joaovitorgdev.github.io/atlas-escolar-demo/), com dados fictícios |
 
-## No dia a dia
+</details>
 
-Python, FastAPI, SQL (PostgreSQL e SQLite), pytest, Docker, GitHub Actions e Linux.
-Programo com o Claude Code como apoio e reviso o código gerado com testes e conferência dos dados contra a fonte.
-
-## In English
+<details>
+<summary><b>In English</b></summary>
 
 Python developer (back-end, automation, applied AI) based in Belo Horizonte, Brazil. Software development intern at the Minas Gerais State Department of Education. English B2.
 
-[LinkedIn](https://www.linkedin.com/in/guimaraesjoaovitor/) · joaovitorg.dev@gmail.com
+</details>
+
+<sub>Este perfil é gerado por código: as seções são componentes React com shadcn/ui e Tailwind, renderizados em SVG por um GitHub Action que roda todo dia (<code>perfil/gerar.tsx</code>).</sub>
