@@ -76,7 +76,7 @@ export const PROJETOS: Projeto[] = [
     tema: "Segurança · IA · MCP",
     descricao:
       "Gateway MCP que detecta injeção indireta de prompt em documentos públicos em português e barra a ação que manda dados para um destino tirado do documento.",
-    prova: "80 testes · 87% de cobertura · CI",
+    prova: "86 testes · 87% de cobertura · CI",
     stack: ["Python", "MCP", "PyTorch", "scikit-learn"],
     cor: "#2dd4bf",
   },
