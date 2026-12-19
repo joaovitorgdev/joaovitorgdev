@@ -4,14 +4,12 @@
 //   npm run gerar      dados reais (GITHUB_TOKEN ou GH_TOKEN no ambiente)
 //   npm run exemplo    dados inventados, só para ver o layout
 
-import { execFileSync } from "node:child_process"
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs"
+import { mkdirSync, writeFileSync } from "node:fs"
 import { dirname, join } from "node:path"
 import { fileURLToPath } from "node:url"
-import type { ReactElement } from "react"
-import { renderToStaticMarkup } from "react-dom/server"
 import { PROJETOS, USUARIO } from "./conteudo"
 import { type Dados, coletar, dadosExemplo } from "./dados"
+import { type Secao, compilarCss, paraSvg } from "./montar"
 import { Atividade, TAMANHO_ATIVIDADE } from "./secoes/atividade"
 import { Cabecalho, TAMANHO_CABECALHO } from "./secoes/cabecalho"
 import { Placar, TAMANHO_PLACAR } from "./secoes/placar"
@@ -21,38 +19,6 @@ import { Stack, TAMANHO_STACK } from "./secoes/stack"
 
 const PASTA = dirname(fileURLToPath(import.meta.url))
 const SAIDA = join(PASTA, "svg")
-
-type Secao = { nome: string; titulo: string; tamanho: { largura: number; altura: number }; elemento: ReactElement }
-
-function compilarCss(): string {
-  const cli = join(PASTA, "..", "node_modules", "@tailwindcss", "cli", "dist", "index.mjs")
-  const destino = join(PASTA, ".cache", "estilo.css")
-  mkdirSync(dirname(destino), { recursive: true })
-  execFileSync(process.execPath, [cli, "-i", join(PASTA, "estilo.css"), "-o", destino, "--minify"], {
-    cwd: join(PASTA, ".."),
-    stdio: ["ignore", "ignore", "inherit"],
-  })
-  return readFileSync(destino, "utf8")
-}
-
-function escaparAtributo(texto: string): string {
-  return texto.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;")
-}
-
-function paraSvg(secao: Secao, css: string): string {
-  const { largura, altura } = secao.tamanho
-  // dentro do XHTML, o <svg> embutido só vira gráfico com o namespace explícito
-  const html = renderToStaticMarkup(secao.elemento).replace(/<svg /g, `<svg xmlns="http://www.w3.org/2000/svg" `)
-  return [
-    `<svg xmlns="http://www.w3.org/2000/svg" width="${largura}" height="${altura}" viewBox="0 0 ${largura} ${altura}" role="img" aria-label="${escaparAtributo(secao.titulo)}">`,
-    `<title>${escaparAtributo(secao.titulo)}</title>`,
-    `<foreignObject x="0" y="0" width="${largura}" height="${altura}">`,
-    `<div xmlns="http://www.w3.org/1999/xhtml" class="font-sans text-foreground antialiased">`,
-    `<style><![CDATA[${css}]]></style>`,
-    html,
-    "</div></foreignObject></svg>\n",
-  ].join("")
-}
 
 function secoes(dados: Dados): Secao[] {
   return [

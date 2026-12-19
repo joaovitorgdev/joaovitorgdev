@@ -38,15 +38,15 @@ export function Cabecalho() {
   )
 }
 
-function Grade() {
+export function Grade({ altura = 340 }: { altura?: number }) {
   return (
-    <svg className="absolute inset-0 opacity-40" width="880" height="340" aria-hidden="true">
+    <svg className="absolute inset-0 opacity-40" width="880" height={altura} aria-hidden="true">
       <defs>
         <pattern id="grade" width="22" height="22" patternUnits="userSpaceOnUse">
           <path d="M22 0H0V22" fill="none" stroke="#15213a" strokeWidth="1" />
         </pattern>
       </defs>
-      <rect width="880" height="340" fill="url(#grade)" />
+      <rect width="880" height={altura} fill="url(#grade)" />
     </svg>
   )
 }

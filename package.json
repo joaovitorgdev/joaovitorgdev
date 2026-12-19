@@ -6,6 +6,7 @@
   "scripts": {
     "gerar": "tsx perfil/gerar.tsx",
     "exemplo": "tsx perfil/gerar.tsx --exemplo",
+    "repos": "tsx perfil/repos/gerar.tsx",
     "tipos": "tsc --noEmit"
   },
   "dependencies": {

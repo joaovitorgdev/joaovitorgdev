@@ -87,6 +87,12 @@
   to { transform: translateX(980px); }
 }
 
+/* linha de terminal aparece, uma depois da outra */
+@keyframes surge {
+  from { opacity: 0; transform: translateY(4px); }
+}
+
+.surge { animation: surge 0.5s ease-out var(--atraso, 0s) both; }
 .passa { animation: passa var(--dur, 6s) linear var(--atraso, 0s) infinite both; }
 .segura { animation: segura var(--dur, 6s) ease-in var(--atraso, 0s) infinite both; }
 .cresce { transform-origin: left; animation: cresce 1.2s cubic-bezier(0.2, 0.7, 0.2, 1) var(--atraso, 0s) both; }
